@@ -4,6 +4,9 @@
 
 Basit tanım:
 
+LLM: büyük veriyle eğitilmiş, insan dilini anlayan ve yeni metinler üretebilen yapay zekâ modelleridir. 
+
+
 > İnsan diliyle yazılmış metinleri anlayan ve yeni metin üretebilen yapay zekâ modelleridir.
 
 ---
@@ -163,3 +166,13 @@ Sen LangChain öğreniyorsun ya:
 İstersen sana bir sonraki adımda:
 
 👉 “LangChain ile sıfırdan RAG sistemi (adım adım proje)” kurdurabilirim.
+
+
+
+Büyük Dil Modeli (LLM), insan dilini işlemek, anlamak ve üretmek üzere devasa metin verileriyle eğitilmiş gelişmiş bir üretken yapay zekâ modelidir. ChatGPT gibi yapay zekâ uygulamalarının arka planda çalışan motorudur.
+
+Temel Özellikleri
+Çalışma Mantığı: Metinleri işlerken kelimeler arasındaki istatistiksel ilişkileri çözer ve bir sonraki kelimeyi tahmin ederek cümleler oluşturur.
+Transformer Mimarisi: Kelimeleri sırayla değil aynı anda analiz ederek, karmaşık cümleleri, bağlamı ve uzun metinleri hızlıca kavrar.
+Kullanım Alanları
+İçerik Üretimi: Makale, özet, e-posta ve yaratıcı metin yazımı.Kodlama: Yazılım geliştirme, kod yazma ve mevcut koddaki hataları ayıklama.Analiz: Duygu analizi, veri sınıflandırma, çeviri ve dil öğrenimi.Popüler ModellerChatGPT (OpenAI)Gemini (Google)LLaMA (Meta)Modelin yapısını, mimarisini veya arkasındaki teknolojiyi daha detaylı incelemek isterseniz, AWS Büyük Dil Modelleri kaynağına göz atabilirsiniz.
